@@ -9,7 +9,7 @@
 > 마이크로프로세서와 입출력 모듈이 하나의 칩으로 만들어져 정해진 기능을 수행하는 컴퓨터 입니다.
 
 
-[아두이노 우노 보드의 구조](https://mblogthumb-phinf.pstatic.net/20150325_83/roboholic84_1427273294376nx4HB_PNG/%C7%C1%B7%B9%C1%A8%C5%D7%C0%CC%BC%C71.png?type=w2)
+아두이노 우노 보드의 구조 : [https://kiwipedia-sundries.tistory.com/18](https://kiwipedia-sundries.tistory.com/18)
 
 [아두이노 통합개발 환경](https://mblogthumb-phinf.pstatic.net/MjAxNzA0MDNfMTUw/MDAxNDkxMTg0MzY3Mzgx.7uJf8gmIR83MxUl8CJ1owPaAOfMffxHdqtBSRrnDrosg.VWpEeiEPRRQpNxwmwTIOk-NlUZ18UJwGors9u199vvgg.PNG.roboholic84/%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8_%EC%8A%A4%EC%BC%80%EC%B9%98_%EA%B8%B0%EB%8A%A5.png?type=w2)
 
