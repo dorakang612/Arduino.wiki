@@ -5,7 +5,6 @@
 <회로 설계 추천>
 1. [https://www.circuito.io/](https://www.circuito.io/)
 
-<a href = "https://www.circuito.io/" target = "_blank">circuito.io</a>
 
 # Arduino Circuit Diagram
 
@@ -16,14 +15,18 @@
 전위란 전기장 내에서 단위 전하가 가지는 위치에너지를 말하는 것으로 전위는 낮은곳(Ground)로 흐르게 됩니다. 전압이란 전위의 차이를 말하는데, 전류가 흐를 때 발생합니다. 가장 많이 사용되는 전위는 3.3V, 5V, 12V입니다. 자신이 사용하고자 하는 전위와 목적에 맞는 전원 공급이 필요합니다.
 
 ## 브래드 보드(Breadboard)
+![브레드보드](https://www.makeall.com/member/file_guest/1893400515_iYce2jT1_BEC6B5CEC0CCB3EB3.png)
 
-브래드 보드는 납떔없이 아두이노 회로를 꾸밀 수 있는 기판입니다. 서로 연결된 구멍에 전선을 꽂으면 회로적으로 연결이되는 것과 같은 것 입니다.
+브래드 보드는 납떔없이 아두이노 회로를 꾸밀 수 있는 기판입니다. 내부에는 한 줄씩 철들이 있어 같은 철에 꽂힌 부품들끼리 연결되게 설계되어 있습니다. 한 부품의 단자들을 모두 한 줄에 연결하면 쇼트현상이 발생하고 작동이 안되니, 반드시 서로 다른 줄에 연결시켜야합니다.
+
+![브레드 보드 연결 설명](https://t1.daumcdn.net/cfile/tistory/2504E94757D6482C20)
 
 참고 : [http://www.makeshare.org/bbs/board.php?bo_table=Parts&wr_id=46](http://www.makeshare.org/bbs/board.php?bo_table=Parts&wr_id=46)
 
 ## 점퍼선
-![점퍼선](http://makeshare.org/data/editor/1703/thumb-b8fba66967061747fae5723bede39439_1489481019_55_700x222.png)
+![점퍼와이어](http://makeshare.org/data/editor/1703/thumb-b8fba66967061747fae5723bede39439_1489481019_55_700x222.png)
 
+브레드보드 사용시 전류가 흐르도록하며 배선을 편리하게 하기위해서 사용하는 핀이 꼽힌 전선입니다. 점퍼선에 핀이 튀어나온 부분이 (M) 수단자 부분, 튀어나오지 않은 부분을 (F) 암단자 부분이라고 합니다. 양쪽 핀이 둘다 튀어나와 있으면 M-M 타입 점퍼선, 들어가 있으면 F-F 타입 점퍼선, 한 쪽은 나오고 한쪽은 들어가 있다면 M-F타입 점퍼선 입니다. 
 
 ## 핀 맵(Pin Out)
 
